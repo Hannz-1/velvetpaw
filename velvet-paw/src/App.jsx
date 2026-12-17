@@ -58,7 +58,7 @@ function Logo() {
   );
 }
 
-const BOOKING_URL = "https://app.groomslot.co.uk/book/the-velvet-paw-kettering-qr05nc";
+const BOOKING_URL = "https://app.groomslot.co.uk/business/the-velvet-paw-kettering-qr05nc";
 
 function BookingButton() {
   return (
